@@ -1,0 +1,5 @@
+class: Substitution
+fields:
+  original: String
+  substitute: String
+  reason: String

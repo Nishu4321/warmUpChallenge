@@ -1,0 +1,7 @@
+class: Meal
+fields:
+  name: String
+  type: String
+  prepTime: String
+  instructions: List<String>
+  ingredients: List<String>

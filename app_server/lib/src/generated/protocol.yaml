@@ -1,0 +1,23 @@
+emailIdp:
+  - login:
+  - startRegistration:
+  - verifyRegistrationCode:
+  - finishRegistration:
+  - startPasswordReset:
+  - verifyPasswordResetCode:
+  - finishPasswordReset:
+  - hasAccount:
+jwtRefresh:
+  - refreshAccessToken:
+cookingPlan:
+  - generateCookingPlan:
+  - saveCookingPlan:
+  - toggleGroceryItem:
+  - getRecentPlans:
+todo:
+  - getAllTodos:
+  - createTodo:
+  - updateTodo:
+  - deleteTodo:
+greeting:
+  - hello:

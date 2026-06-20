@@ -1,0 +1,14 @@
+class: CookingPlan
+table: cooking_plan
+fields:
+  dayDescription: String
+  budgetLimit: double
+  estimatedTotalCost: double
+  isBudgetFeasible: bool
+  budgetStatus: String
+  breakfast: Meal
+  lunch: Meal
+  dinner: Meal
+  groceryList: List<GroceryItem>
+  substitutions: List<Substitution>
+  createdAt: DateTime
